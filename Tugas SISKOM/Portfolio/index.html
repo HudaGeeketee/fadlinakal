@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I eat glue</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <div class="card-header">
+                <div class="pic">
+                    <img src="Images/pwisgoisionmi.PNG" alt="Profile Image">
+                </div>
+                <div class="name">Hudzaifah Abdurrahman Jahuriy</div>
+                <div class="role">A Silly Guy That Excels in Programming</div>
+                <div class="role">(Not)</div>
+            </div>
+            <div class="card-body">
+                <div class="info-item">
+                    <span class="label">Kelas</span>
+                    <span class="value">X TJAT </span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Hobby</span>
+                    <span class="value">Gaming & Eating</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">No Absensi</span>
+                    <span class="value">17</span>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.instagram.com/hudaisreal/" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/hudz-hudd-0227963ab/" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="profile-card">
+            <h1>Portfolio</h1>
+            <div class="portfolio">
+                <div class="pf-item">
+                   <img src="Images/Screenshot 2026-03-03 104317.png">
+                </div>
+                <div class="pf-item">
+                   <video controls width="100%" height="100%" poster="Images/Fatass Teto.jpg">
+                        <source src="Videos/goldship.mp4" type="video/mp4">
+                        <source src="Videos/goldship.webm" type="video/webm"> 
+                   </video>
+                </div>
+                <div class="pf-item">
+                   <video controls width="100%" height="100%" poster="Images/The devil dante.jpg">
+                        <source src="Videos/ants.mp4" type="video/mp4">
+                        <source src="Videos/ants.webm" type="video/webm"> 
+                   </video>
+                </div>
+            </div>
+        </div>
+        <script>
+        document.querySelectorAll('.pf-item').forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('zoomed');
+            });
+        });
+    </script>
+    </div>
+</body>
+</html>
